@@ -1,0 +1,7 @@
+{
+  "name": "Nebula Navigator AR",
+  "description": "An AR gesture-controlled flight game where you navigate an aircraft and shoot obstacles using hand gestures.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
